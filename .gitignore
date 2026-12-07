@@ -1,0 +1,45 @@
+# build output (build.sh, build-apk.py, build-exe.py)
+holdfast.html
+0447-sfxdata.js
+*.apk
+*.idsig
+*.aab
+*.exe
+*.dll
+*.class
+*.dex
+*.bin
+build-apk/
+build-exe/
+build-pack/
+android/version.txt
+pc/version.txt
+
+# signing keys and local secrets
+*.keystore
+*.jks
+*.p12
+*.pfx
+*.pem
+.env
+.env.*
+
+# the assets folder: only the sound pack and its volume trims are part of this repo
+assets/*
+!assets/res0.pak
+!assets/sfx-choices.json
+
+# caches
+__pycache__/
+*.pyc
+*.cache
+node_modules/
+
+# test screenshots written next to the page
+/*.png
+
+# editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the game's crest (the gate's, #wipe and #boot in head.html), for the launch: Android 12+ shows it on its own splash, and launch.xml keeps it on the window
+     until the page draws its gate over it. 288 dp with the ring 192 dp across, as Android sizes a splash icon without a background; the page starts its crest
+     at the same size (196.92 css px, the inline script after #boot) -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="288dp" android:height="288dp" android:viewportWidth="288" android:viewportHeight="288">
+    <group android:scaleX="4.92308" android:scaleY="4.92308" android:translateX="45.538" android:translateY="45.538">
+        <path android:pathData="M1.5,20a18.5,18.5 0 1,0 37,0a18.5,18.5 0 1,0 -37,0z" android:fillColor="#22263A" android:strokeColor="#ECBC4C" android:strokeWidth="2" />
+        <path android:pathData="M20 6l11 4v8c0 8-5 13-11 15C14 31 9 26 9 18v-8z" android:fillColor="#C8443A" android:strokeColor="#ECBC4C" android:strokeWidth="2" android:strokeLineJoin="round" />
+        <path android:pathData="M14.5 24.5V15l2.6 2.6 2.9-4.2 2.9 4.2 2.6-2.6v9.5z" android:fillColor="#FFE08A" android:strokeColor="#2B2130" android:strokeWidth="1.1" android:strokeLineJoin="round" />
+    </group>
+</vector>

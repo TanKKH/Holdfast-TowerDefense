@@ -1,0 +1,92 @@
+{
+ "ui_click": {
+  "vol": 1.47
+ },
+ "coin": {
+  "vol": 3.5
+ },
+ "build": {
+  "vol": 3.27
+ },
+ "wave": {
+  "vol": 1.21
+ },
+ "shot_roost": {
+  "vol": 3.5
+ },
+ "shot_hide": {
+  "vol": 1.76
+ },
+ "shot_well": {
+  "vol": 1.4
+ },
+ "shot_obelisk": {
+  "vol": 0.6
+ },
+ "shot_loom": {
+  "vol": 3.2
+ },
+ "shot_potion": {
+  "vol": 1.57
+ },
+ "stomp": {
+  "vol": 1.54
+ },
+ "glass": {
+  "vol": 2.97
+ },
+ "freeze": {
+  "vol": 1.6
+ },
+ "star": {
+  "vol": 1.62
+ },
+ "oath": {
+  "vol": 1.46
+ },
+ "heal": {
+  "vol": 0.56
+ },
+ "whoosh": {
+  "vol": 2.0
+ },
+ "thit": {
+  "vol": 1.33
+ },
+ "ehit": {
+  "vol": 0.9
+ },
+ "die_goblin": {
+  "vol": 1.24
+ },
+ "die_brute": {
+  "vol": 1.25
+ },
+ "hatk_sword": {
+  "vol": 1.4
+ },
+ "hdie_aveline": {
+  "vol": 1.75
+ },
+ "groan": {
+  "vol": 1.23
+ },
+ "squelch": {
+  "vol": 1.83
+ },
+ "scream": {
+  "vol": 1.22
+ },
+ "rise": {
+  "vol": 0.7
+ },
+ "thunder": {
+  "vol": 2.0
+ },
+ "sk_mallet": {
+  "vol": 1.54
+ },
+ "hatk_bell": {
+  "vol": 2.34
+ }
+}

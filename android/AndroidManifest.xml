@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Holdfast for Android: one full-screen WebView showing the page packed in assets/holdfast.bin (pack.cjs, opened by MainActivity). Built without Gradle, see build-apk.py -->
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" package="com.holdfast.td">
+    <!-- for the two Google Fonts and Play together (Firebase); the game itself runs offline with fallback fonts -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <application
+        android:label="Holdfast"
+        android:icon="@mipmap/ic_launcher"
+        android:roundIcon="@mipmap/ic_launcher"
+        android:theme="@style/App"
+        android:hardwareAccelerated="true"
+        android:allowBackup="true"
+        android:largeHeap="true"
+        android:appCategory="game"
+        android:isGame="true">
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:launchMode="singleTask"
+            android:screenOrientation="sensorLandscape"
+            android:resizeableActivity="false"
+            android:configChanges="orientation|screenSize|screenLayout|smallestScreenSize|keyboard|keyboardHidden|navigation|uiMode|density">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

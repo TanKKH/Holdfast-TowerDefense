@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- the window's background while the app starts: night blue with the crest in the middle, where the system splash (Android 12+) leaves it. The WebView is
+     clear until the page has drawn, so this shows through instead of a blank screen; MainActivity puts plain night blue back once the page says it is ready -->
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:drawable="@color/bg" />
+    <item android:drawable="@drawable/crest" android:gravity="center" android:width="288dp" android:height="288dp" />
+</layer-list>
