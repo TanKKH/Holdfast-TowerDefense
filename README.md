@@ -4,6 +4,9 @@ A tower defense game for the browser, Android and Windows, written in plain Java
 with no game engine and no framework. Two players on their own devices can hold the
 same road together in real-time online co-op.
 
+**[Play in the browser](https://tankkh.netlify.app/game-development?guest=1)**, or download
+the Android and Windows apps from the same page.
+
 No sprite sheets or art files: every picture is drawn by the code as the game runs ·
 16,000+ path-drawing calls · 3.1 MB of drawing code in 20 parts
 
@@ -278,4 +281,4 @@ comments were tidied for reading.
 
 All rights reserved. The source is published to be read; see [LICENSE](LICENSE).
 
-Author: TanKKH (https://tankkh.netlify.app)
+Author: TanKKH (https://tankkh.netlify.app/?guest=1)
